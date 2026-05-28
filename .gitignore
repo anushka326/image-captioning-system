@@ -1,0 +1,5 @@
+.idea/
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+dataset/Flickr8k_Dataset/
